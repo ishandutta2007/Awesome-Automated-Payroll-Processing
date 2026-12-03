@@ -130,28 +130,21 @@ A curated list of the best open-source automated payroll processing software, fu
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global payroll software market is estimated at **$13.7 billion to $25.6 billion** in 2026 (depending on whether broader HR compliance and HCM suites are included), growing at an 8%–10% CAGR. The market is **moderately concentrated at the enterprise top-tier**—where legacy giants like ADP and Paychex hold a dominant share—while remaining **highly fragmented across the mid-market and SME segments** due to thousands of regional compliance rules and fast-growing cloud challengers.
 
-* [Gusto (AutoPilot Automated Payroll)](https://gusto.com) - All-in-one cloud payroll, benefits, and HR platform featuring AutoPilot® hands-free payroll runs, automatic federal/state/local tax filings, W-2/1099 generation, and Gusto Gus AI.
-
-* [Rippling Payroll](https://rippling.com) - Unified workforce and global payroll platform syncing live HRIS, time-tracking, and expense data to run domestic and international payroll in minutes with automated tax compliance.
-
-* [OnPay](https://onpay.com) - Cloud payroll and HR platform for small businesses offering automated tax filings, multi-state payroll runs, benefits administration, and accounting integrations.
-
-* [QuickBooks Payroll (Intuit)](https://intuit.com) - Integrated payroll solution inside QuickBooks Online featuring Auto Payroll, same-day direct deposit, automated tax penalty protection, and W-2/1099 e-filing.
-
-* [Paychex Flex](https://paychex.com) - Enterprise and SMB cloud HCM and payroll platform offering automated payroll processing, tax administration, garnishment services, and HR compliance support.
-
-* [Patriot Payroll](https://patriotsoftware.com) - Affordable online payroll software for US small businesses featuring Full Service automated tax filing, direct deposit, time-off tracking, and accounting integration.
-
-* [Square Payroll](https://squareup.com) - Full-service cloud payroll built for hourly and salaried teams with automatic tax filings, Square POS timecard import, tip splitting, and instant payouts.
-
-* [Wave Payroll](https://waveapps.com) - Simple online payroll software integrated with Wave Accounting offering direct deposit, automatic tax calculations, and self-service employee portals.
-
-* [SurePayroll (Paychex)](https://surepayroll.com) - Online payroll service tailored for micro-businesses and household employers featuring Auto Payroll, mobile payroll runs, and automated tax filing.
-
-* [Deel Global Payroll](https://deel.com) - Global payroll and Employer of Record (EOR) platform automating multi-currency payroll, local statutory tax filings, and compliance across 100+ countries.
-
-* [ADP Run & ADP Workforce Now](https://adp.com) - Industry-leading payroll and HCM suite offering automated payroll runs, proactive error detection (ADP Assist), tax compliance, and global payroll coverage.
-
-* [Paylocity](https://paylocity.com) - Cloud payroll and HCM software featuring on-demand payment, automated tax compliance, expense management, and modern employee engagement tools.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Square Payroll](https://squareup.com) | Full-service cloud payroll built for hourly and salaried teams with automatic tax filings, Square POS timecard import, tip splitting, and instant payouts. | **$35/mo** + $6/mo per person paid (Contractor-only: $6/mo per person, no base fee) | No free tier or standard free trial | **~$24.2B** annual revenue (Block, Inc., FY 2025) |
+| [ADP Run & ADP Workforce Now](https://adp.com) | Industry-leading payroll and HCM suite offering automated payroll runs, proactive error detection (ADP Assist), tax compliance, and global payroll coverage. | **$79/mo** + $4/mo per employee (ADP RUN est.); **$39/mo** + $5/mo per employee (Roll by ADP) | **3-month free trial** on Roll by ADP; ADP RUN offers custom quotes & demos only | **~$21.95B** annual revenue (FY 2026) |
+| [QuickBooks Payroll (Intuit)](https://intuit.com) | Integrated payroll solution inside QuickBooks Online featuring Auto Payroll, same-day direct deposit, automated tax penalty protection, and W-2/1099 e-filing. | **$50/mo** + $7/mo per employee (Workforce Payroll entry plan) | **30-day free trial** (with full feature access; alternative promo: 50%–70% off base for 3 months) | **~$21.45B** annual revenue (Intuit, FY 2026) |
+| [Paychex Flex](https://paychex.com) | Enterprise and SMB cloud HCM and payroll platform offering automated payroll processing, tax administration, garnishment services, and HR compliance support. | **$39/mo** + $5/mo per employee (Essentials plan est.) | No free tier or free trial (interactive demos & walkthroughs upon request) | **~$6.51B** annual revenue (FY 2026) |
+| [Paylocity](https://paylocity.com) | Cloud payroll and HCM software featuring on-demand payment, automated tax compliance, expense management, and modern employee engagement tools. | **$22–$32/mo** per employee (PEPM est., custom quote) | No free tier or free trial (personalized product demos upon request) | **~$1.77B** annual revenue (FY 2026) |
+| [Deel Global Payroll](https://deel.com) | Global payroll and Employer of Record (EOR) platform automating multi-currency payroll, local statutory tax filings, and compliance across 100+ countries. | **$24–$29/mo** per employee (Payroll); **$5/mo** per employee (HR Core); **$599/mo** per employee (EOR) | No free payroll trial (occasional free HRIS tier for very small teams; demos available) | **~$1.5B+ ARR** (~$17.3B valuation) |
+| [Rippling Payroll](https://rippling.com) | Unified workforce and global payroll platform syncing live HRIS, time-tracking, and expense data to run domestic and international payroll in minutes with automated tax compliance. | **$35–$40/mo** base + **$8/mo** per user (platform entry, plus payroll module) | No standard free trial (demos upon request; startup partner promos offer targeted free months) | **~$1.0B ARR** (~$16.8B valuation) |
+| [Gusto (AutoPilot Automated Payroll)](https://gusto.com) | All-in-one cloud payroll, benefits, and HR platform featuring AutoPilot® hands-free payroll runs, automatic federal/state/local tax filings, W-2/1099 generation, and Gusto Gus AI. | **$49/mo** + $6/mo per person (Simple Plan) | No standard free trial (partner links occasionally offer 1–3 months free or gift cards) | **>$1.0B ARR** (~$9.3B valuation) |
+| [Wave Payroll](https://waveapps.com) | Simple online payroll software integrated with Wave Accounting offering direct deposit, automatic tax calculations, and self-service employee portals. | **$40/mo** + $6/mo per employee or contractor | **30-day free trial** (full payroll features; accounting tier is free forever) | **~$60M–$120M+** est. annual revenue (acquired by H&R Block for $405M) |
+| [SurePayroll (Paychex)](https://surepayroll.com) | Online payroll service tailored for micro-businesses and household employers featuring Auto Payroll, mobile payroll runs, and automated tax filing. | **$20/mo** + $4/mo per employee (No Tax Filing); **$29/mo** + $7/mo per employee (Full-Service) | **1-month free trial** (often extended via seasonal promos) | **~$75M–$77M+** est. annual revenue (acquired by Paychex for $115M) |
+| [Patriot Payroll](https://patriotsoftware.com) | Affordable online payroll software for US small businesses featuring Full Service automated tax filing, direct deposit, time-off tracking, and accounting integration. | **$17/mo** + $4/mo per worker (Basic); **$37/mo** + $5/mo per worker (Full Service) | **30-day free trial** (full access, often bundled with 50% off for first 3 months) | **~$28M–$31M** est. annual revenue (>$200M valuation) |
+| [OnPay](https://onpay.com) | Cloud payroll and HR platform for small businesses offering automated tax filings, multi-state payroll runs, benefits administration, and accounting integrations. | **$49/mo** + $6/mo per worker | **First month free** (full-service payroll trial) | **~$25M–$30M** est. annual revenue (~$280M–$500M est. valuation) |
